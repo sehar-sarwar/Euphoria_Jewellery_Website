@@ -43,13 +43,7 @@ The platform provides users with a seamless shopping experience through product 
 | PHP | Backend Development |
 | MySQL | Database Management |
 
-## 📸 Screenshots
 
-Add screenshots of your website here to showcase its design and functionality.
-
-<p align="center">
-  <i>Project screenshots can be added here.</i>
-</p>
 
 ## 🚀 How to Run
 
